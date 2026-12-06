@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quizmas · Operator</title>
+<link rel="stylesheet" href="stage.css">
+<link rel="stylesheet" href="operator.css">
+<script src="host-data.js" defer></script>
+<script src="operator.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div><strong>Quizmas</strong><span>Operator only</span></div>
+  <button id="open">Open projector window</button>
+</header>
+<main>
+  <section class="navigation" aria-label="Controls">
+    <p id="projection" role="status">Projector window closed</p>
+    <label>Jump to <select id="jump"></select></label>
+    <div class="row">
+      <button id="back">← Back</button>
+      <button id="next" class="primary">Next →</button>
+      <button id="collect" class="primary" hidden>Confirm sheets collected</button>
+    </div>
+    <label class="row"><input id="motion" type="checkbox" checked> Allow Bag motion</label>
+    <button id="bag" hidden>Animate The Bag</button>
+  </section>
+  <section class="current">
+    <p id="label" class="eyebrow"></p>
+    <h1 id="prompt"></h1>
+    <p id="intro"></p>
+    <div id="private" hidden>
+      <h2>Scoring</h2>
+      <strong id="answer"></strong>
+      <p id="notes"></p>
+      <p><a id="source" hidden>Bank card and sources</a></p>
+    </div>
+    <div id="media" hidden>
+      <h2>Provisional media cue</h2>
+      <p id="cue"></p>
+      <div id="pictures" hidden>
+        <img id="preview" alt="Operator preview">
+        <label>Load a local picture <input id="picture" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      </div>
+      <div id="music" hidden>
+        <label>Load a prepared local excerpt <input id="audio" type="file" accept="audio/*"></label>
+        <div class="row"><button id="play" disabled>Play clip</button><button id="stop" disabled>Stop clip</button></div>
+      </div>
+      <p id="mediaStatus" role="status"></p>
+    </div>
+    <form id="winner" hidden>
+      <h2>Project the winner</h2>
+      <label>Team <input name="team" required maxlength="40" autocomplete="off"></label>
+      <label>Score out of 40 <input name="score" required type="number" min="0" max="40"></label>
+      <button class="primary" type="submit">Project winner</button>
+    </form>
+  </section>
+  <details class="setup">
+    <summary>Media setup and reserves</summary>
+    <p>Choose any approved substitutions before the round begins. Tell the scorer. Add the local files from their question states before play, and return to Welcome when ready. Prepared audio must match the operator cue.</p>
+    <div id="reserves"></div>
+  </details>
+</main>
+</body>
+</html>

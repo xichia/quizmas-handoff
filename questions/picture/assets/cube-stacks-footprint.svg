@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" role="img" aria-labelledby="title desc">
+  <title id="title">Cube-stack footprint</title>
+  <desc id="desc">Three-by-three grid. The top-right and bottom-middle cells are empty. Row heights from top to bottom are 1, 3 and 2. Column heights from left to right are 3, 1 and 2.</desc>
+  <rect width="720" height="510" fill="#fff"/>
+  <g fill="#cbcbcb">
+    <path d="M145 110h200v100H145z M145 210h300v100H145z M145 310h100v100H145z M345 310h100v100H345z"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="4">
+    <rect x="145" y="110" width="300" height="300"/>
+    <path d="M245 110v300m100-300v300M145 210h300m-300 100h300"/>
+  </g>
+  <g fill="#111" font-family="Arial, sans-serif" text-anchor="middle">
+    <g font-size="25" font-weight="700">
+      <text x="295" y="31">Tallest in column</text>
+      <text x="570" y="105">Tallest in row</text>
+    </g>
+    <g font-size="39" font-weight="700">
+      <text x="195" y="82">3</text>
+      <text x="295" y="82">1</text>
+      <text x="395" y="82">2</text>
+      <text x="570" y="174">1</text>
+      <text x="570" y="274">3</text>
+      <text x="570" y="374">2</text>
+    </g>
+    <rect x="165" y="447" width="29" height="29" fill="#cbcbcb" stroke="#111" stroke-width="2"/>
+    <text x="206" y="471" text-anchor="start" font-size="26">Square with a stack</text>
+  </g>
+</svg>

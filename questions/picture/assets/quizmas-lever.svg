@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="A beam with two marked blocks and a central pivot">
+  <rect width="1000" height="420" fill="#fff"/>
+  <path d="M500 232 L440 350 H560 Z" fill="#435369" stroke="#172438" stroke-width="5"/>
+  <path d="M80 222 H920" stroke="#172438" stroke-width="16" stroke-linecap="round"/>
+  <path d="M100 211v43 M180 211v43 M260 211v43 M340 211v43 M420 211v43 M500 211v43 M580 211v43 M660 211v43 M740 211v43 M820 211v43 M900 211v43" stroke="#172438" stroke-width="5"/>
+  <g fill="#e7ecf3" stroke="#172438" stroke-width="5">
+    <rect x="194" y="100" width="132" height="114" rx="8"/>
+    <rect x="594" y="100" width="132" height="114" rx="8"/>
+  </g>
+  <g fill="#172438" font-family="Arial, sans-serif" font-size="49" font-weight="bold" text-anchor="middle">
+    <text x="260" y="174">2 kg</text>
+    <text x="660" y="174">?</text>
+  </g>
+</svg>

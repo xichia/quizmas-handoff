@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="white"/>
+<path d="M30 30H570V570H30Z M210 30V570 M390 30V570 M30 210H570 M30 390H570" fill="none" stroke="#1c283a" stroke-width="6"/>
+<defs><path id="a" d="M0 -55 L42 -10 H15 V55 H-15 V-10 H-42 Z" fill="#1c283a"/></defs>
+<use href="#a" transform="translate(120 120) rotate(0)"/>
+<use href="#a" transform="translate(300 120) rotate(90)"/>
+<use href="#a" transform="translate(480 120) rotate(180)"/>
+<use href="#a" transform="translate(120 300) rotate(90)"/>
+<use href="#a" transform="translate(300 300) rotate(180)"/>
+<use href="#a" transform="translate(480 300) rotate(270)"/>
+<use href="#a" transform="translate(120 480) rotate(180)"/>
+<use href="#a" transform="translate(300 480) rotate(270)"/>
+<text x="480" y="512" text-anchor="middle" font-family="Arial,sans-serif" font-size="90" font-weight="bold" fill="#1c283a">?</text></svg>

@@ -1,0 +1,13 @@
+# Canva production direction
+
+The initial Canva reconstructions are not final: the originals in the saved reference are the visual master. Build every final visual layout and export in Canva. Keep source pixels intact; do not replace the wordmark with a similar font or use a generative redraw.
+
+- **Projector cover:** The exact poster crop is 1141 × 694. At 1080 px high it scales ~1.56× and fits proportionally at 1775 × 1080. Preserve the lettering and halftone; use a matching cream field if needed to fill 16:9 without stretching or clipping the art. The exact artwork is already in Canva uploads as MAHc1r9xskQ. Do not infer large-print quality from a projector check.
+- **A4 answer sheet:** The 540 × 780 original crop has about 67 effective ppi at A4, regardless of enlarged output pixel dimensions. Retain exact masthead and numbered tiles as art, with a light touch on interpolation; rebuild only the team-name writing rule and eight answer rules as crisp editable Canva lines, keeping the original placement, negative space, and black-on-white look. Print-proof at actual size before finalising.
+- **Photo slides:** Use a borderless, edge-to-edge photo panel across the whole side or designated portion of the canvas. No trim, white inset, frame or drop shadow. Use an asymmetric split if it suits the image; art-direct the crop so the relevant detail stays visible (expand the panel or change its split rather than sacrifice clue content). Keep question copy on its own panel, and answers/reveals separated.
+
+## Cover edge proof
+Compared a generated cream-paper underlay against extension sampled from the actual left/right paper edge. In the aligned 16:9 diagnostic the original-edge extension blended better; the generated stock introduced a warm tone jump at the joins. Use `design/assets/quizmas-original-paper-edges.png` as a separate full-bleed Canva background, with the unchanged 1775.6 × 1080 artwork centered on top. Saved on the four-slide Canva proof and checked at normal preview scale. Keep original-image answer sheet as requested; earlier vector-rule plan is superseded.
+
+### Corner accent revision
+Replaced the single tall spike with a shallow three-point crop of the poster’s actual halftone. The transparent `design/assets/quizmas-corner-three-point-ink.png` preserves the existing Canva image box and 27% opacity. The Canva master was checked for the replacement across all 94 interior pages; the original cover and clue images are unchanged. On the full-width axolotl slide the accent stays in the cream panel, not over the picture. Re-export the deck after this revision; prior export jobs are not the release.

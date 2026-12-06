@@ -1,0 +1,47 @@
+slot	path	role	difficulty	fact_key
+R1.1	questions/spoken/perth-council-house-typhoon-test.md	standard	medium	perth-council-house-typhoon-test
+R1.2	questions/spoken/elf-spaghetti-topping.md	standard	medium	buddy-tops-spaghetti-with-maple-syrup
+R1.3	questions/spoken/kings-park-boab-truck-relocation.md	standard	medium	kings-park-boab-truck-relocation
+R1.4	questions/spoken/eliza-sculpture-crawley-baths.md	standard	hard	eliza-sculpture-crawley-baths
+R1.5	questions/spoken/merv-hughes-hat-trick-whose-balls.md	standard	easy	merv-hughes-hat-trick-whose-balls
+R1.6	questions/spoken/wa-gold-sovereigns.md	standard	hard	perth-mint-struck-gold-sovereigns-1899-1931
+R1.7	questions/spoken/perth-carols-2016-langley-park.md	standard	medium	perth-carols-2016-langley-park
+R1.8	questions/spoken/australia-ii-trophy.md	standard	medium	australia-ii-won-americas-cup
+R2.1	questions/picture/perth-bell-tower.md	standard	easy	perth-landmark-is-bell-tower
+R2.2	questions/picture/double-pennant-flag.md	standard	medium	nepal-flag-has-two-pennants
+R2.3	questions/picture/backgammon-board.md	standard	medium	long-triangle-board-game-is-backgammon
+R2.4	questions/picture/great-wave-mount-fuji-hidden.md	standard	easy	hokusai-great-wave-shows-mount-fuji-in-wave-hollow
+R2.5	questions/picture/computer-mouse-patent.md	standard	medium	engelbart-patented-computer-mouse
+R2.6	questions/picture/axolotl.md	standard	medium	axolotl-is-ambystoma-mexicanum
+R2.7	questions/picture/arrow-grid-clockwise-rotation.md	standard	easy	arrow-grid-clockwise-rotation
+R2.8	questions/picture/penrose-triangle-illusion.md	standard	hard	penrose-triangle-illusion
+R3.1	questions/spoken/microwave-door-mesh-wavelengths.md	standard	hard	microwave-door-mesh-wavelengths
+R3.2	questions/spoken/hoover-dam-cooled-concrete-column-gaps.md	standard	medium	hoover-dam-cooled-concrete-column-gaps
+R3.3	questions/spoken/caesar-salad-tijuana.md	standard	medium	caesar-salad-associated-with-tijuana
+R3.4	questions/spoken/blue-stilton-needles-oxygen.md	standard	medium	blue-stilton-needles-oxygen
+R3.5	questions/spoken/eames-navy-plywood-leg-splint.md	standard	medium	eames-navy-plywood-leg-splint
+R3.6	questions/spoken/crepuscular-animals.md	standard	hard	animals-active-at-dawn-and-dusk-are-crepuscular
+R3.7	questions/spoken/eiffel-tower-time-signal-longitude.md	standard	medium	eiffel-tower-time-signal-longitude
+R3.8	questions/spoken/kintsugi-gold-lacquer-repair.md	standard	medium	kintsugi-repairs-ceramics-with-gold-lacquer
+R4.1	questions/music/kylie-head-artist.md	standard	easy	kylie-minogue-recorded-cant-get-you-out-of-my-head
+R4.2	questions/music/cardigans-lovefool.md	standard	easy	cardigans-recorded-lovefool
+R4.3	questions/music/awkward-artist.md	standard	medium	san-cisco-recorded-awkward
+R4.4	questions/music/music-tutti-frutti.md	standard	easy	little-richard-recorded-tutti-frutti
+R4.5	questions/music/alvvays-archie-marry-me.md	standard	medium	alvvays-recorded-archie-marry-me
+R4.6	questions/music/gravy-artist.md	standard	medium	paul-kelly-recorded-how-to-make-gravy
+R4.7	questions/music/rockin-tree-artist.md	standard	hard	brenda-lee-recorded-rockin-around-the-christmas-tree
+R4.8	questions/music/thunderstruck-title.md	standard	easy	ac-dc-recorded-thunderstruck
+R5.1	questions/spoken/champagne-pinot-noir-skin-contact-pink-juice.md	standard	medium	champagne-pinot-noir-skin-contact-pink-juice
+R5.2	questions/spoken/phil-sorites-heap-paradox.md	standard	hard	sorites-paradox-vague-heap-boundary
+R5.3	questions/spoken/lesotho-low-point-vs-mount-wellington.md	standard	medium	lesotho-low-point-vs-mount-wellington
+R5.4	questions/spoken/cupboard-magnetic-catch-hinge-side-opening.md	standard	medium	cupboard-magnetic-catch-hinge-side-opening
+R5.5	questions/spoken/locke-baker-violinist-accountability.md	standard	medium	locke-baker-violinist-accountability
+R5.6	questions/spoken/advent-rose-candle-sunday-christmas.md	standard	medium	advent-rose-candle-sunday-christmas
+R5.7	questions/spoken/eight-sided-die-matching-odds.md	standard	medium	eight-sided-die-matching-odds
+R5.8	questions/spoken/mirror-clock.md	standard	medium	mirror-image-of-four-oclock-clock-shows-eight-oclock
+Reserve picture 1	questions/picture/fruit-still-life-peaches-picture.md	standard	easy	chardin-fruit-jug-and-glass-includes-peaches
+Reserve picture 2	questions/picture/wa-horizontal-pic.md	standard	medium	wa-horizontal-pic
+Reserve music 3	questions/music/wonderwall-title.md	standard	medium	oasis-recorded-wonderwall
+Reserve music 4	questions/music/music-tame-impala-less-i-know.md	standard	medium	tame-impala-recorded-the-less-i-know-the-better
+Tiebreaker 1	questions/spoken/eyre-highway-straight.md	tiebreaker	medium	eyre-highway-balladonia-caiguna-straight-is-146-6-km
+Tiebreaker 2	questions/spoken/rubik-first-cube-prototype-year.md	tiebreaker	medium	erno-rubik-built-first-magic-cube-prototype-in-1974

@@ -1,0 +1,17 @@
+# Quizmas | Decisions and open work
+
+| Decision | Why | Result |
+|---|---|---|
+| Aim for 888 reviewed questions, not 1,000 | Preserve independent review and make time for the show. A held draft doesn't count. | 890 accepted cards in the frozen curation input; 903 in the final working bank. The growth schedule was stopped. |
+| Curate 40 from the bank, rather than reuse the first playable list | Give the show a deliberate arc and medium-to-difficult feel. | Five rounds of eight, four media reserves and two tiebreakers. The Council House storm question opens the show. |
+| Keep pictures to actual picture questions | Decorative photos cluttered the screen and could cue answers. | Picture clues are self-contained. The show uses a triangle grid for R2.1 and a circled device for R2.5; the frozen curation remains intact. |
+| Preserve the original print art; don't make Canva a show dependency | The original rough texture is intentional, and the host needs to own and edit the materials. | A4 print PDF, editable offline PowerPoint and a still-only backup. |
+| Keep Mini Bag on transition beats | Motion shouldn't compete for attention during a question. | 12 reusable poses with GIFs and stills. Final PowerPoint loops its embedded cues while a transition slide is displayed; the fallback uses stills. |
+| Hand over a new, working repository | Keep the method and completed work without shipping every old Git change or requiring access to Ian's accounts. | One initial commit; open tasks, workflow, historical checks and show assets are included. |
+
+## Next work in order
+
+- [ ] Rehearse on the actual Elford machine: screen routing, collection holds, hidden tiebreakers, Mini Bag playback, and the still-only fallback.
+- [ ] Check picture legibility from the back, starting with the triangle grid, Fuji and the circled patent drawing.
+- [ ] Prepare the eight authorised music excerpts and match levels on the house system; keep metadata off the projector. Music isn't bundled.
+- [ ] Print one answer sheet at actual size. After the rehearsal, record any changes as a small release and rerun the checks.

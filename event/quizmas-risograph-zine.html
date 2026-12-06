@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quizmas · Risograph Zine</title>
+<style>
+:root{--ink:#102e25;--paper:#fff7e3;--red:#ab321f;--gold:#ffcb62}*{box-sizing:border-box}body{margin:0;background:#eae7dd;color:var(--ink);font-family:system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:24px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}button,select{font:inherit;padding:8px 14px;border:1px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:white}.screen{aspect-ratio:16/9;background:var(--ink);color:var(--paper);position:relative;container-type:inline-size;display:grid;grid-template-rows:auto 1fr auto;padding:4%;border-top:8px solid var(--red);overflow:hidden}.top,.bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:2.25cqw;font-weight:750}.top{border-bottom:1px solid #ffffff55;padding-bottom:2%}.brand{font-family:Georgia,serif;font-weight:bold}.bottom{border-top:1px solid #ffffff55;padding-top:2%}.bottom span:last-child,.tag{color:var(--gold)}.slide{display:grid;align-content:center;min-height:0}.tag{font-size:2.5cqw;font-weight:800}.slide h1{font-size:6.2cqw;line-height:1.06;margin:.14em 0 0;letter-spacing:-.025em}.slide h1.hero{font: bold 16cqw/.94 Georgia,serif}.star{color:var(--gold);font-size:4cqw}.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%}.media{position:relative;height:27cqw;display:grid;place-items:center;background:var(--paper);color:var(--ink);font-size:2cqw;text-align:center;padding:6%}.media img{max-width:100%;max-height:100%;position:absolute;inset:0;margin:auto;padding:7%}.media img[hidden]{display:none}.hint{font-size:1rem;margin:8px 0 20px}.paper{background:white;color:#111;width:min(100%,210mm);margin:0 auto;padding:15mm;border-top:5px solid var(--red)}.paper header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid;padding-bottom:6mm}.paper h1{font:700 30pt Georgia,serif;margin:0}.paper h2{font-size:17pt;margin:7mm 0 5mm}.team{display:flex;align-items:end;gap:4mm;font-weight:750}.line{border-bottom:1px solid;flex:1;height:9mm}.paper ol{padding-left:0;list-style:none;margin:4mm 0 7mm}.paper li{display:flex;align-items:end;gap:6mm;height:18mm}.paper li span:first-child{width:7mm;font-weight:750}.paper footer{display:flex;justify-content:space-between;gap:8px;border-top:1px solid;padding-top:4mm;font-size:10pt}.screen:fullscreen{width:100%;height:100%;aspect-ratio:auto;max-height:100vh}.screen:fullscreen .slide{max-width:100%}[hidden]{display:none!important}@page{size:A4 portrait;margin:12mm}@media print{body,main{background:white;margin:0;padding:0}nav,.screen,.hint{display:none!important}.paper,.paper[hidden]{display:block!important;width:100%;padding:4mm 0 0;border-color:black;margin:0}.paper li{height:18mm}}
+
+.theme-picker{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.theme-picker button{font-weight:750}.theme-picker button:nth-child(1){border-bottom:4px solid #bd3e2b}.theme-picker button:nth-child(2){border-bottom:4px solid #f47850}.theme-picker button:nth-child(3){border-bottom:4px solid #a69aff}.theme-note{margin:.2rem 0 1rem;font-size:.95rem}
+.screen{isolation:isolate}.screen::after{position:absolute;content:"";z-index:-1;pointer-events:none}.paper ol{counter-reset:none}
+[data-theme=zine]{--ink:#271d24;--red:#a52a2d}
+[data-theme=zine] .screen{background:#f7e7c7;color:#241b22;border:0;border-left:1.4vw solid #ae332e;background-image:radial-gradient(#45322928 .65px,transparent .65px);background-size:5px 5px}
+[data-theme=zine] .screen::after{right:-4%;bottom:-18%;width:34%;height:45%;transform:rotate(-13deg);background:repeating-linear-gradient(0deg,#a32c2a66 0 1px,transparent 1px 5px)}
+[data-theme=zine] .top,[data-theme=zine] .bottom{border-color:#502a34;font-family:monospace;text-transform:uppercase}
+[data-theme=zine] .slide h1,[data-theme=zine] .slide h1.hero{font-family:Georgia,serif;font-weight:900}
+[data-theme=zine] .slide h1.hero{color:#a32c2a;transform:rotate(-4deg);transform-origin:left center;text-shadow:3px 3px #271d24}
+[data-theme=zine] .tag,[data-theme=zine] .star,[data-theme=zine] .bottom span:last-child{color:#a32c2a}
+[data-theme=zine] .paper header{font-family:monospace;text-transform:uppercase;border-bottom:4px double}
+[data-theme=zine] .paper li span:first-child{border:1px solid;text-align:center;transform:rotate(-4deg)}
+
+
+@media print{.theme-picker,.theme-note{display:none!important}.paper{color:#000}.paper li span:first-child{print-color-adjust:economy}}
+[data-theme=zine] .screen:has(.hero)::before{content:"";position:absolute;z-index:-1;inset:12% 1% 6% 43%;background:radial-gradient(#a52a2d90 1px,transparent 1.3px);background-size:5px 5px;clip-path:polygon(50% 0%,60% 28%,88% 10%,76% 38%,100% 48%,76% 58%,94% 86%,62% 72%,53% 100%,41% 75%,11% 95%,25% 66%,0 53%,28% 44%,7% 17%,39% 34%)}
+[data-theme=zine] .paper h1{font-style:italic}
+@media print{.paper li span:first-child{border:1px solid #000}}
+</style>
+<main data-theme="zine">
+
+<nav aria-label="Preview controls"><button data-view="0">Welcome</button><button data-view="1">Spoken</button><button data-view="2">Picture</button><button data-view="3">Music</button><button data-view="4">Reveal</button><button data-view="5">Answer sheet</button><button id="full">Fullscreen</button><button id="print">Print sheet</button></nav>
+<section class="screen" id="screen" aria-label="Screen preview"><div class="top"><span class="brand">Quizmas</span><span id="round"></span></div><div class="slide" id="slide"></div><div class="bottom"><span>The Elford</span><span id="index"></span></div></section>
+<p class="hint" id="hint"></p>
+<section class="paper" id="paper" hidden><header><h1>Quizmas</h1><strong>The Elford</strong></header><h2><label for="roundSelect">Answer sheet</label></h2><select id="roundSelect" aria-label="Choose round" class="hint"><option>The Warm-Up</option><option>Picture Round</option><option>A Bit of Everything</option><option>Music Round</option><option>Last Orders</option></select><p id="paperRound"></p><div class="team">Team name <span class="line"></span></div><ol id="lines"></ol><footer><span>Hand in after question 8.</span><span>Score ______ / 8</span></footer></section>
+</main>
+<script>
+const slides=[
+['Welcome','Hosted by the Bag','<span class="star" aria-hidden="true">✦</span><h1 class="hero">Quizmas</h1>','Five rounds · Eight questions each'],
+['Round 1 · The Warm-Up','Question 1 of 8','<h1>What nickname do locals give the sea breeze that rolls in on summer afternoons in Perth?</h1>','Spoken question preview'],
+['Round 2 · Picture Round','Question 2 of 8','<div class="split"><h1>Which country flies this flag?</h1><div class="media"><span>Flag image</span><img alt="" src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Nepal.svg" onerror="this.hidden=true"></div></div>','Picture cue preview. The image requires internet access.'],
+['Round 4 · Music Round','Question 2 of 8','<span class="tag">Name the track</span><h1>What’s the title of this Oasis track?</h1>','Music cue preview. Playback is separate.'],
+['Round 1 · The Warm-Up','Answer 1 of 8','<span class="tag">Answer</span><h1>The Fremantle Doctor</h1>','Reveal preview. Show after sheets are collected.']
+];
+const el=id=>document.getElementById(id);
+const buttons=[...document.querySelectorAll('[data-view]')];
+function show(i){
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ el('screen').hidden=i===5;el('paper').hidden=i!==5;el('full').disabled=i===5;
+ if(i===5){el('hint').textContent='Choose a round, then print one A4 sheet per team.';return}
+ const [round,index,markup,hint]=slides[i];
+ el('round').textContent=round;el('index').textContent=index;el('slide').innerHTML=markup;el('hint').textContent=hint;
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));
+el('full').onclick=()=>el('screen').requestFullscreen?.();
+el('print').onclick=()=>window.print();
+function setRound(){const s=el('roundSelect');el('paperRound').textContent='Round '+(s.selectedIndex+1)+' · '+s.value}
+el('roundSelect').onchange=setRound;
+el('lines').innerHTML=Array.from({length:8},(_,i)=>'<li><span>'+(i+1)+'</span><span class="line"></span></li>').join('');
+setRound();show(0);
+</script>
