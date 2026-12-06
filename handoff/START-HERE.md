@@ -10,13 +10,13 @@
 ## What's in the repository
 
 - A verified slot map for the 40 scored questions and reveals, plus two hidden tiebreakers. The sheet-collection and reveal screens are separate. The two PowerPoint files have 107 normal slides and 5 hidden pages (tiebreak prompts/answers and picture credits).
-- The selected 4K masters are optional; see [show files](show/README.md) for the separate artwork pack. [Mini Bag's 12 GIFs and transparent stills](../design/mini-bag/README.md) are reusable. The latest main PowerPoint loops its embedded GIFs while their slides are on screen. The standalone GIFs are one-shot source files; the fallback deck uses stills.
+- The selected 4K masters are optional; they are included under [finalised-slides](show/finalised-slides/). [Mini Bag's 12 GIFs and transparent stills](../design/mini-bag/README.md) are reusable. The latest main PowerPoint loops its embedded GIFs while their slides are on screen. The standalone GIFs are one-shot source files; the fallback deck uses stills.
 - The 903-question reviewed bank, workflow and review logs. `curation/` is the historical selection from the exactly **890** accepted cards (source ID `b9d9bce`), with the medium–hard revision (source ID `10c99ae`); the later show overrides are in the host script, not a rewrite of the frozen bank.
 - The older HTML kit and Canva drafts are prototypes or earlier design references, not the current show. The print PDF is included; there is no full-show projector PDF in this archive. If you need one, export the still-only PowerPoint in desktop PowerPoint after checking slide layouts; keep answers and notes private.
 
 ## Continue in Git or with an agent
 
-Clone the repository to preserve Git history, or download and extract the source ZIP if you only need the files. This is a one-commit snapshot; earlier Git history is not included. The frozen 890 cards are bundled separately so curation is still reproducible. Run these checks from the project root. No sign-in is needed to download it. Before giving it to your agent, read [CHATGPT-START.txt](CHATGPT-START.txt).
+Clone the repository to preserve Git history, or download and extract the source ZIP if you only need the files. This is a clean snapshot; the original project’s Git history is not included. The frozen 890 cards are bundled separately so curation is still reproducible. Run these checks from the project root. No sign-in is needed to download it. Before giving it to your agent, read [CHATGPT-START.txt](CHATGPT-START.txt).
 
 ```sh
 git status --short --branch
@@ -24,8 +24,9 @@ python3 tools/check_pool.py
 python3 curation/verify.py
 python3 handoff/verify-show.py
 shasum -a 256 -c handoff/show/ASSETS.sha256
+shasum -a 256 -c handoff/show/OPTIONAL-4K.sha256
 ```
 
 The checks inspect the bank, frozen curation, exact show wording (including the later overrides), deck package integrity, media links, slide order, reveal gates, and animation metadata. They do not simulate the Elford room or prove PowerPoint playback.
 
-See [how the project was managed](../PROJECT-WORKFLOW.md) and [the decision log](../PROJECT-DECISIONS.md). The two decks and Mini Bag motion are tracked and are included in a fresh clone. The standalone 4K masters are available separately and are not required.
+See [how the project was managed](../PROJECT-WORKFLOW.md) and [the decision log](../PROJECT-DECISIONS.md). A fresh clone includes both decks, Mini Bag motion and the standalone 4K masters.

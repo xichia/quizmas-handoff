@@ -1,5 +1,3 @@
 .DS_Store
 .quizmas-run.lock/
 __pycache__/
-# 4K source artwork is optional and not part of this snapshot.
-/handoff/show/finalised-slides/
