@@ -9,7 +9,13 @@
 | Keep Mini Bag on transition beats | Motion shouldn't compete for attention during a question. | 12 reusable poses with GIFs and stills. Final PowerPoint loops its embedded cues while a transition slide is displayed; the fallback uses stills. |
 | Hand over a new, working repository | Keep the method and completed work without shipping every old Git change or requiring access to Ian's accounts. | One initial commit; open tasks, workflow, historical checks and show assets are included. |
 
-## Next work in order
+## Handoff maintenance
+
+- If teams are still equally close after the second tiebreaker, use exactly one identical folded slip per remaining team, including teams that gave the same answer. Mix the slips in view of the room, draw one without looking and announce that team as the winner on slide 106. The host script, operator quickstart and private notes on slide 111 agree.
+- Prepare any picture or music reserve as a complete replacement before the round. Horizontal Falls stays on hold pending a verified image and credit. The released 40-slot lineup stays in place.
+- The release verifier now checks host wording and scoring, the slide index, operator navigation and score totals against the released show.
+
+## Checks for any future staging
 
 - [ ] Rehearse on the actual Elford machine: screen routing, collection holds, hidden tiebreakers, Mini Bag playback, and the still-only fallback.
 - [ ] Check picture legibility from the back, starting with the triangle grid, Fuji and the circled patent drawing.

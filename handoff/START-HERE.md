@@ -14,19 +14,19 @@
 - The 903-question reviewed bank, workflow and review logs. `curation/` is the historical selection from the exactly **890** accepted cards (source ID `b9d9bce`), with the medium–hard revision (source ID `10c99ae`); the later show overrides are in the host script, not a rewrite of the frozen bank.
 - The older HTML kit and Canva drafts are prototypes or earlier design references, not the current show. The print PDF is included; there is no full-show projector PDF in this archive. If you need one, export the still-only PowerPoint in desktop PowerPoint after checking slide layouts; keep answers and notes private.
 
-## Continue in Git or with an agent
+## Verify a clone or source ZIP
 
-Clone the repository to preserve Git history, or download and extract the source ZIP if you only need the files. This is a clean snapshot; the original project’s Git history is not included. The frozen 890 cards are bundled separately so curation is still reproducible. Run these checks from the project root. No sign-in is needed to download it. Before giving it to your agent, read [CHATGPT-START.txt](CHATGPT-START.txt).
+Clone the repository if you need Git history, or download and extract the source ZIP if you only need the files. Both include the frozen 890-card curation input. No sign-in is needed to download either. If you cloned, use `git status --short --branch` to confirm your checkout is clean before you edit. From the project root of either download, run these checks with Python 3.9 or newer and `shasum`.
 
 ```sh
-git status --short --branch
 python3 tools/check_pool.py
 python3 curation/verify.py
 python3 handoff/verify-show.py
+python3 -m unittest discover -s tools -v
 shasum -a 256 -c handoff/show/ASSETS.sha256
 shasum -a 256 -c handoff/show/OPTIONAL-4K.sha256
 ```
 
-The checks inspect the bank, frozen curation, exact show wording (including the later overrides), deck package integrity, media links, slide order, reveal gates, and animation metadata. They do not simulate the Elford room or prove PowerPoint playback.
+These checks run offline using the Python standard library. They inspect the bank, frozen curation, show wording and scoring, operator navigation, score formulas, deck package integrity, and media. Follow the [operator quickstart](OPERATOR-QUICKSTART.md) separately for PowerPoint playback and room checks.
 
-See [how the project was managed](../PROJECT-WORKFLOW.md) and [the decision log](../PROJECT-DECISIONS.md). A fresh clone includes both decks, Mini Bag motion and the standalone 4K masters.
+For an explicitly requested edit, see [the maintenance steps](../PROJECT-WORKFLOW.md#maintain-the-handoff) and [the agent starter](CHATGPT-START.txt).

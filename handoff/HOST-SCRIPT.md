@@ -53,7 +53,7 @@ Show version: Round 2 starts with the triangle grid, and Q5 uses the circled mou
 
 **Transition.** “From here, the clues are all on the screen. Some of the best bits are the smallest.”
 
-Show and read one at a time. Replay the numbered slides before collection. Move all credits, filenames and captions to the reveal deck.
+Show and read one at a time. Replay the numbered slides before collection. Keep filenames, identifying captions and credits off the question slides. Show credits on the matching in-deck answer reveal or the hidden picture credits slide (112).
 
 ### Read aloud
 
@@ -71,7 +71,7 @@ Show and read one at a time. Replay the numbered slides before collection. Move 
 1. Show the complete [triangle grid](../questions/picture/assets/triangle-grid.svg) on slide 24. Check its line contrast from the furthest seat.
 2. Show the [Wikimedia Commons flag image](https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg) against a light, plain background. Preserve the entire two-pennant outline, with the label off-screen. Commons marks the design as public domain.
 3. Show the [board and opening layout](https://commons.wikimedia.org/wiki/File:Backgammon_Layout.jpg) with its 24 triangles visible. Keep the name off-screen. Credit TaurusEmerald via Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-4. The Met record JP2972, Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), ca. 1830–32. Public-domain image. Show the full print; crop off the record title and identifying caption only, retaining the wave, boats and small Fuji. Credit: The Metropolitan Museum of Art, Henry L. Phillips Collection, bequest 1939. No labels are visible within the artwork. Back-seat check: the full scene and small mountain must both read. Use the peaches reserve if the detail disappears.
+4. The Met record JP2972, Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), ca. 1830–32. Public-domain image. Show the full print; crop off the record title and identifying caption only, retaining the wave, boats and small Fuji. Credit: The Metropolitan Museum of Art, Henry L. Phillips Collection, bequest 1939. No labels are visible within the artwork. Back-seat check: the full scene and small mountain must both read. If the detail disappears, consider the peaches reserve using the preparation checklist below.
 5. Use slide 28: the red circle marks part 16, the position indicator. The clue is drawn from the first sheet of [US patent 3,541,541](https://patents.google.com/patent/US3541541A/en), Douglas Engelbart. Keep the file name and patent title off the projector.
 6. Show [the adult axolotl side-on](https://commons.wikimedia.org/wiki/File:Axolotl_Wild_Type.jpg), large enough to make the external gills clear. Display the photo without its filename or caption. Include the credit on the answer reveal or credits slide. Photo by Mariblubb via Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 7. Show [the arrow grid](../questions/picture/assets/arrow-grid.svg) on its own. Check grid and arrow legibility at the Elford before selecting it.
@@ -139,7 +139,7 @@ Read the prompt before the clip. Use the named original version, hide the player
 2. Use the studio recording of Lovefool from First Band on the Moon. Try 0:08–0:22, then audition for a clear phrase without answer-bearing lyrics. Hide the filename and player. Check the exact copy for recognisable music before committing the cut.
 3. Use “Awkward” by San Cisco. Audition a short excerpt that includes the back-and-forth vocals. Keep the artist and track title off the question screen. Set the exact in/out points only after auditioning the duet on the chosen copy.
 4. Little Richard, original Specialty recording of ‘Tutti Frutti’; cue opening vocal and piano, around 0:00–0:10.
-5. Use Alvvays’ original studio track from Alvvays (2014). Try 0:00–0:18. Preview the excerpt before use and stop before the vocal hook names Archie. Hide artist and title metadata. The intro alone may be too hard. Audition a longer pre-hook phrase if needed, or use the Oasis reserve. Cut before the vocal names Archie or gives the title phrase.
+5. Use Alvvays’ original studio track from Alvvays (2014). Try 0:00–0:18. Preview the excerpt before use and stop before the vocal hook names Archie. Hide artist and title metadata. The intro alone may be too hard. Audition a longer pre-hook phrase if needed. Consider the Oasis reserve only after following the preparation checklist below. Cut before the vocal names Archie or gives the title phrase.
 6. “How to Make Gravy” by Paul Kelly, original 1996 studio recording. Try 0:00–0:28. Audition to include the first sung lines and keep the artist and title off-screen.
 7. “Rockin’ Around the Christmas Tree” by Brenda Lee, original 1958 recording. Try 0:00–0:20. Audition to include the vocal hook. Keep the player off-screen. The sung title is fine because the point is for the singer.
 8. “Thunderstruck” by AC/DC, original 1990 studio version from The Razors Edge. Try 0:00–0:24 to give teams the opening guitar riff. Audition the chosen copy and stop before the first shouted title.
@@ -185,7 +185,7 @@ Read the prompt before the clip. Use the named original version, hide the player
 
 ## Media reserves · provisional
 
-Use these as replacements before the round starts. Keep eight scored questions.
+Prepare any replacement before the round starts. Obtain the exact image or recording, verify its source and any reuse terms, and test the crop or excerpt. Update the paired question and in-deck answer reveal in both PowerPoints, the scoring and accepted answers in this script, and any required credit on the reveal or credits slide. Privately check the prompt, reveal, scoring and credit against both decks before using the reserve. Keep eight scored questions. Hold the round if the scheduled cue fails and no replacement has passed these checks.
 
 ### Peaches
 
@@ -201,13 +201,13 @@ Swap in for the Great Wave if Mount Fuji disappears at room distance. Keep the b
 
 ### Horizontal Falls
 
-Swap in for the axolotl if the gills do not read. Preserve both water gaps.
+**On hold.** The specified image link has not been cleared. Keep this reserve out of play until a verified replacement image, source and credit pass the preparation checklist.
 
 **Read.** This aerial view shows a Kimberley tidal feature where water rushes through parallel gaps. What is it?
 
 **Score.** Horizontal Falls.
 
-**Cue.** Use [the aerial photograph](https://commons.wikimedia.org/wiki/File:Horizontal_Falls.jpg) with both water gaps visible and the caption off-screen. On the reveal, credit Pete Heatherwick (Reefpix), cropped from the Commons original, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+**Candidate cue.** The [aerial image link on file](https://commons.wikimedia.org/wiki/File:Horizontal_Falls.jpg) is unverified. A cleared crop must show both water gaps, with any identifying caption off the question slide. Use the verified credit and licence for the exact image on the reveal or credits slide.
 
 [Bank card and sources](../questions/picture/wa-horizontal-pic.md).
 
@@ -237,18 +237,20 @@ Swap in for San Cisco if the duet excerpt does not land. Ask for the recording a
 
 ## Tiebreakers
 
-Only tied teams answer. Give each team one written guess in the stated unit. The smallest absolute difference wins. Use the spare only among teams still tied on the first distance.
+Only tied teams answer. Give each team one written guess in the stated unit. The smallest absolute difference wins. Use the spare only among teams still tied on the first distance. If teams are equally close on the spare, use the final draw below.
 
 ### Primary · Eyre Highway
 
 > On WA’s Eyre Highway, how long is the signed straight stretch between Balladonia and Caiguna? Give your guess in kilometres to one decimal place.
 
-**Answer.** 146.6 kilometres. Ask each tied team for one guess in kilometres to one decimal place. The smallest absolute difference from 146.6 wins. If guesses are equally close, use a spare tiebreaker. [Bank card and sources](../questions/spoken/eyre-highway-straight.md).
+**Answer.** 146.6 kilometres. Ask each tied team for one guess in kilometres to one decimal place. The smallest absolute difference from 146.6 wins. If guesses are equally close, use the Rubik’s Cube spare. [Bank card and sources](../questions/spoken/eyre-highway-straight.md).
 
 ### Spare · Rubik’s Cube
 
 > In what year did Hungarian designer Ernő Rubik build the first prototype of the puzzle we know as Rubik’s Cube?
 
-**Answer.** 1974. Closest whole year wins. If guesses are equally close, use a spare. The target is the prototype year. [Bank card and sources](../questions/spoken/rubik-first-cube-prototype-year.md).
+**Answer.** 1974. Closest whole year wins. The target is the prototype year. If still tied, draw one of the remaining teams at random and announce that team as the winner on slide 106. [Bank card and sources](../questions/spoken/rubik-first-cube-prototype-year.md).
 
-**Close.** Confirm the winning score out of 40 and award prizes.
+**Final draw.** Put exactly one identical folded slip per remaining team into a container, with the team name inside. Give every eligible team its own slip, even if several gave the same answer. Mix the slips in view of the room and draw one without looking.
+
+**Close.** Confirm the winning score out of 40 and announce the winner on slide 106. Award prizes, then advance to goodnight on slide 107.
