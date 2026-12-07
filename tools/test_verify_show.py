@@ -85,6 +85,21 @@ class VerifyShowTests(unittest.TestCase):
             'OPERATOR-QUICKSTART.md first reveal',
         )
 
+    def test_final_draw_excludes_eliminated_teams(self):
+        self.assert_drift_rejected(
+            'OPERATOR-QUICKSTART.md', 'draw one of the remaining teams at random',
+            'draw one of the original tied teams at random', 'expected final tiebreak rule',
+        )
+
+    def test_final_draw_names_one_winner(self):
+        self.assert_drift_rejected(
+            'HOST-SCRIPT.md',
+            'If still tied, draw one of the remaining teams at random '
+            'and announce that team as the winner on slide 106.',
+            'If still tied, announce joint winners on slide 106.',
+            'HOST-SCRIPT.md spare reveal: expected final tiebreak rule',
+        )
+
     def test_score_row_cannot_reference_another_team(self):
         self.assert_drift_rejected(
             'team-scores.csv', 'SUM(B4:F4)', 'SUM(B3:F3)', 'team-scores.csv row 4 column G',

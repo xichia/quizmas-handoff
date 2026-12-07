@@ -237,7 +237,7 @@ Swap in for San Cisco if the duet excerpt does not land. Ask for the recording a
 
 ## Tiebreakers
 
-Only tied teams answer. Give each team one written guess in the stated unit. The smallest absolute difference wins. Use the spare only among teams still tied on the first distance. If teams are equally close on the spare, declare them joint winners.
+Only tied teams answer. Give each team one written guess in the stated unit. The smallest absolute difference wins. Use the spare only among teams still tied on the first distance. If teams are equally close on the spare, use the final draw below.
 
 ### Primary · Eyre Highway
 
@@ -249,6 +249,8 @@ Only tied teams answer. Give each team one written guess in the stated unit. The
 
 > In what year did Hungarian designer Ernő Rubik build the first prototype of the puzzle we know as Rubik’s Cube?
 
-**Answer.** 1974. Closest whole year wins. If guesses are equally close, declare those teams joint winners. The target is the prototype year. [Bank card and sources](../questions/spoken/rubik-first-cube-prototype-year.md).
+**Answer.** 1974. Closest whole year wins. The target is the prototype year. If still tied, draw one of the remaining teams at random and announce that team as the winner on slide 106. [Bank card and sources](../questions/spoken/rubik-first-cube-prototype-year.md).
 
-**Close.** Confirm the winning score out of 40 and announce the winner or joint winners on slide 106. Award prizes, then advance to goodnight on slide 107.
+**Final draw.** Put exactly one identical folded slip per remaining team into a container, with the team name inside. Give every eligible team its own slip, even if several gave the same answer. Mix the slips in view of the room and draw one without looking.
+
+**Close.** Confirm the winning score out of 40 and announce the winner on slide 106. Award prizes, then advance to goodnight on slide 107.

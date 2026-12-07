@@ -11,7 +11,7 @@
 
 ## Handoff maintenance
 
-- If teams are still equally close after the second tiebreaker, announce joint winners. The host script, operator quickstart and private notes on slide 111 agree.
+- If teams are still equally close after the second tiebreaker, use exactly one identical folded slip per remaining team, including teams that gave the same answer. Mix the slips in view of the room, draw one without looking and announce that team as the winner on slide 106. The host script, operator quickstart and private notes on slide 111 agree.
 - Prepare any picture or music reserve as a complete replacement before the round. Horizontal Falls stays on hold pending a verified image and credit. The released 40-slot lineup stays in place.
 - The release verifier now checks host wording and scoring, the slide index, operator navigation and score totals against the released show.
 

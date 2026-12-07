@@ -202,6 +202,17 @@ def verify_slide_index(path, deck, placements):
     assert not missing, f'{path.name}: missing slots: {", ".join(missing)}'
 
 
+def verify_final_tiebreak(text, label):
+    rule = (
+        'If still tied, draw one of the remaining teams at random '
+        'and announce that team as the winner on slide 106.'
+    )
+    # Require the complete instruction as a sentence in the relevant context.
+    assert re.search(r'(?:^|[.!?]\s+)' + re.escape(rule) + r'(?=\s|$)', text), (
+        f'{label}: expected final tiebreak rule: {rule}'
+    )
+
+
 def verify_quickstart(path, deck, placements, texts, notes, rounds):
     source = path.read_text(encoding='utf-8')
     rows = re.findall(r'^\|\s*([1-5]) · ([^|]+)\|([^\n]+)\|$', source, re.M)
@@ -242,23 +253,18 @@ def verify_quickstart(path, deck, placements, texts, notes, rounds):
     navigation = re.findall(r'^- At [0-9]+, [^\n]+', source, re.M)
     assert len(navigation) == 1, f'{path.name}: expected one tally and tiebreak navigation bullet'
     assert re.search(r'\bout of 40\b', navigation[0]), f'{path.name}: expected tally out of 40'
-    assert re.search(
-        r'\. If teams are equally close on the second tiebreaker, announce them as joint winners at 106\.',
-        navigation[0], re.I,
-    ), f'{path.name}: expected joint winners at 106 after a tied spare'
+    verify_final_tiebreak(navigation[0], f'{path.name} tally and tiebreak navigation bullet')
     roles = (
         ('tally', r'^- At (\d+),', 105, 'Checking scores'),
         ('first tiebreaker', r'jump privately to hidden (\d+)', 108, 'TIEBREAKER On WA'),
         ('first reveal', r'then reveal (\d+)', 109, 'TIEBREAKER / ANSWER'),
         ('spare tiebreaker', r'use (\d+) and \d+ only if still tied', 110, 'SPARE TIEBREAKER In what year'),
         ('spare reveal', r'use \d+ and (\d+) only if still tied', 111, 'SPARE TIEBREAKER / ANSWER'),
-        ('winners', r'[Rr]eturn to (\d+) for winners', 106, 'Congratulations!'),
+        ('winners', r'[Rr]eturn to (\d+) for (?:the )?winners?\b', 106, 'Congratulations!'),
         ('goodnight', r'then (\d+) for goodnight', 107, 'Goodnight'),
         ('credits', r'Hidden (\d+) contains picture credits', 112, 'Picture credits'),
     )
-    assert re.search(r'\. If guesses are equally close, declare those teams joint winners\.', notes[110], re.I), (
-        f'{deck.name} slide 111: spare reveal notes must explain the joint-winners outcome'
-    )
+    verify_final_tiebreak(notes[110], f'{deck.name} slide 111 spare reveal notes')
     for role, pattern, no, semantic in roles:
         match = re.search(pattern, navigation[0])
         label = f'{path.name} {role} vs {deck.name} slide {no}'
@@ -288,9 +294,8 @@ def verify_documents(handoff, deck, inspection):
     host = handoff / 'HOST-SCRIPT.md'
     host_text = host.read_text(encoding='utf-8')
     spare = re.search(r'^\*\*Answer\.\*\* 1974\. (.+)$', host_text, re.M)
-    assert spare and re.search(r'\. If guesses are equally close, declare those teams joint winners\.', spare[1], re.I), (
-        f'{host.name}: spare reveal must explain the joint-winners outcome'
-    )
+    assert spare, f'{host.name}: missing spare reveal answer'
+    verify_final_tiebreak(spare[1], f'{host.name} spare reveal')
     rounds = verify_host(host, deck, placements, notes, primary_answers)
     verify_slide_index(handoff / 'slide-index.csv', deck, placements)
     verify_quickstart(handoff / 'OPERATOR-QUICKSTART.md', deck, placements, texts, notes, rounds)
