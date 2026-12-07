@@ -11,11 +11,18 @@ The repository was the source of truth, not just a place to store the final deck
 | Make a show, not a bank dump | Built host and projector material, kept prompts separate from reveals, and tested the order and embedded cues. Recorded two later picture-round edits in the show version rather than rewriting the frozen curation. | [Host script](handoff/HOST-SCRIPT.md), [operator page map](handoff/OPERATOR-QUICKSTART.md), [show verifier](handoff/verify-show.py) |
 | Package for handover | Shipped the editable deck, a still-only fallback, original A4 sheet, authoring assets, and instructions. Verified the package from a clean extraction. | [Start here](handoff/START-HERE.md), [release decision log](PROJECT-DECISIONS.md) |
 
-## Continue from here
+## Maintain the handoff
 
-1. Clone the public snapshot (or extract its source ZIP) and open the folder in your agent, terminal or editor. Point the agent at [AGENTS.md](AGENTS.md) and [the starter prompt](handoff/CHATGPT-START.txt). No sign-in is required to download it.
-2. Make one small branch per change. For a question edit, update the card and the evidence; for a show edit, update the matching prompt, reveal, host scoring, and page map together. Ask an independent reviewer to verify any factual or scoring change.
-3. Run the bank and release checks listed in [Start here](handoff/START-HERE.md). Use `git diff` to review changes before committing. Document what changed, why, and what remains untested in the decision log.
-4. Keep a clean release copy. The GitHub snapshot tracks both PowerPoints and the Mini Bag media, so a clone includes them. The 4K masters are tracked separately from the decks and are optional for playback. If you intentionally replace an asset, update the corresponding [show](handoff/show/ASSETS.sha256) or [4K](handoff/show/OPTIONAL-4K.sha256) checksum manifest.
+The project is closed. Work on a specific maintenance request from the owner. Clone the public snapshot and use a branch for the edit. If working with an agent, start with [AGENTS.md](AGENTS.md) and [the starter prompt](handoff/CHATGPT-START.txt).
 
-This snapshot starts with one baseline commit. The old project IDs in curation notes are provenance, not dependencies. The exact historical card text needed by the curation verifier is bundled in `curation/frozen-cards.zip`. The current bank has 903 reviewed questions; it is closed to automatic expansion. Start a new batch only if you choose to reopen it.
+1. Find the round and question in [the host script](handoff/HOST-SCRIPT.md) and look up its prompt and reveal in [the slide index](handoff/slide-index.csv). For a prompt wording edit, update the read-aloud line, the matching prompt slide and its private speaker notes in both PowerPoints. Keep the reveal and scoring key aligned with the prompt. Update the slide index and operator quickstart if navigation changes. Ask an independent reviewer to verify any factual or scoring change.
+2. Record approved wording that differs from frozen curation in the `adjustments` map in [the show verifier](handoff/verify-show.py). For example, an approved wording edit to R1.1 uses the key `(1, 'question', 1)` and the new full prompt as its value. Preserve `curation/` as the record of the original selection.
+3. Run the show verifier before refreshing hashes. When both decks pass, run the following from the project root and replace only the two corresponding entries in [the show asset manifest](handoff/show/ASSETS.sha256).
+
+   ```sh
+   shasum -a 256 handoff/show/Quizmas-Elford.pptx handoff/show/Quizmas-Elford-static.pptx
+   ```
+
+4. Run the full [release checks](handoff/START-HERE.md#verify-a-clone-or-source-zip), review the diff, and log what changed and which playback checks remain open in [the decision log](PROJECT-DECISIONS.md).
+
+The historical project IDs in the curation notes identify the source material. The verifier uses the copy bundled in `curation/frozen-cards.zip`. The current bank has 903 reviewed questions.
